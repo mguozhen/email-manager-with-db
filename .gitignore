@@ -1,0 +1,22 @@
+# Data files (contain real email content)
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.local
+config.local.json
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Test artifacts
+test_*.js
+!tests/test_*.js
